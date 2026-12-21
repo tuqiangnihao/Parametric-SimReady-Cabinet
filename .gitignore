@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.blend*
+*.usd*
+*.zip
+*.log
+src/layout_out/
+SimpleBake_Bakes/
+textures/
+.DS_Store
+Thumbs.db

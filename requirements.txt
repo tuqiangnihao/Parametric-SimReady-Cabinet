@@ -1,0 +1,2 @@
+usd-core==26.11
+openpyxl==3.1.5
