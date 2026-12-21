@@ -1,6 +1,7 @@
 # Parametric SimReady Cabinet
 
 **从宽、深、高生成工业柜体，批量烘焙 PBR 贴图，再把门铰链、抽屉滑轨和接触材质写入 OpenUSD。**
+**在尺寸范围内有无数中尺寸,10中规格。**
 
 [English](docs/README.en.md) · [下载三柜场景](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_3_merged.zip) · [下载 Blender 模板](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_git.blend) · [源代码 ZIP](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/archive/refs/tags/v1.0.0.zip)
 
