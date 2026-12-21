@@ -104,7 +104,6 @@ python examples/verify_scene.py path/to/cabinet_3_merged.usdc --release
 - The release passed static checks for **3 articulations, 19 rigid bodies, 155 colliders, 8 revolute joints and 8 prismatic joints**, including dependency and joint target checks. Test the motion in Isaac Sim as described above.
 - Mass, friction and resistance include estimates. Calibrate against measured equipment for robotics tasks. This project carries no NVIDIA certification.
 
-![Six cabinet variants with different doors, drawers and bases](../assets/variants.jpg)
 
 ## Credits
 
