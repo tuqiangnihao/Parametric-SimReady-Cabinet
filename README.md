@@ -1,17 +1,17 @@
 # Parametric SimReady Cabinet
 
-**从宽、深、高生成工业柜体，批量烘焙 PBR 贴图，再把门铰链、抽屉滑轨和接触材质写入 OpenUSD。**
-**在尺寸范围内有60个主要规格。**
+**从宽、深、高生成工业柜体，批量烘焙 PBR 贴图，再把门铰链、抽屉滑轨和接触材质写入 OpenUSD。
+在尺寸范围内,尺寸不收限制,有60个主要规格。下面列出的是三个参考案例**
 
 [English](docs/README.en.md) · [下载三柜场景](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_3_merged.zip) · [下载 Blender 模板](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_git.blend) · [源代码 ZIP](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/archive/refs/tags/v1.0.0.zip)
 
 ![Isaac Sim 中的抽屉交互演示，画面取自另一款双列柜](assets/cabinet.gif)
 
-*上图来自同系列柜体的 Isaac Sim 交互演示。下表列出本次下载包里的三台柜子。*
+*上图来自同系列柜体的 Isaac Sim 交互演示.*
 
 ## 直接在 Isaac Sim 查看
 
-解压整个 `cabinet_3_merged.zip`。让 `textures/`、`SimpleBake_Bakes/` 和 `cabinet_3_merged.usdc` 保持同级，保留子目录。在 Isaac Sim 用 **File → Open** 打开 USDC。这个包包含一块碰撞地面、三个独立的柜体和 36 张贴图，不需要安装 Blender。
+解压整个 `cabinet_3_merged.zip`。让 `textures/`、`SimpleBake_Bakes/` 和 `cabinet_3_merged.usdc` 保持同级，保留子目录。在 Isaac Sim 或USDView 中打开 打开 USDC。这个包包含一块碰撞地面、三个独立的柜体和贴图。
 
 | 从左到右 | 宽 × 深 × 高（mm） | 门板 | 抽屉 | 旋转 / 滑动关节 |
 |---|---|---|---|---|
@@ -26,9 +26,9 @@
 
 ## 在 Blender 里生成三种规格
 
-用 **Blender 5.2.2 LTS** 打开模板。下载并解压源代码，把 `cabinet_git.blend` 放到与 `src/`、`examples/` 同级的目录。建议先在此目录另存一份工作副本，保留原有零件集合和几何节点。模板和脚本需要配套使用。
+用 **Blender_5.0** 以上版本 打开模板。下载并解压源代码，把 `cabinet_git.blend` 放到与 `src/`、`examples/` 同级的目录。建议先在此目录另存一份工作副本，保留原有零件集合和几何节点。模板和脚本需要配套使用。
 
-切到**物体模式**，在 3D 视口按 **Shift + F4**，逐行输入。前两行只加载函数。
+切到**物体模式**，在 3D 视口按 **Shift + F4**进入工作台，逐行输入。前两行只加载函数。
 
 ```python
 import bpy, runpy
