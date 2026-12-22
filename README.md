@@ -3,8 +3,10 @@
 **从宽、深、高生成工业柜体，批量烘焙 PBR 贴图，再把门铰链、抽屉滑轨和接触材质写入 OpenUSD。
 在尺寸范围内,尺寸不受限制: 宽W600-1200mm 深D450-700mm 高H1600-2000mm
 有60个主要规格。下面列出的是三个参考案例**
-<img width="960" height="540" alt="60Cabinets" src="https://github.com/user-attachments/assets/63ef1800-113c-47db-a451-2eeed3afddba" />
-
+<p align="center">
+  <img width="720" alt="60Cabinets"
+  src="https://github.com/user-attachments/assets/63ef1800-113c-47db-a451-2eeed3afddba" />
+</p>
 [English](docs/README.en.md) · [下载三柜场景](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_3_merged.zip) · [下载 Blender 模板](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_git.blend) · [源代码 ZIP](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/archive/refs/tags/v1.0.0.zip)
 
 
