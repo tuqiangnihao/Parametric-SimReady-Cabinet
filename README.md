@@ -1,15 +1,17 @@
 # Parametric SimReady Cabinet
 
 **从宽、深、高生成工业柜体，批量烘焙 PBR 贴图，再把门铰链、抽屉滑轨和接触材质写入 OpenUSD。
-在尺寸范围内,尺寸不收限制,有60个主要规格。下面列出的是三个参考案例**
+在尺寸范围内,尺寸不受限制: 宽W600-1200mm 深D450-700mm 高H1600-2000mm
+有60个主要规格。下面列出的是三个参考案例**
+<img width="960" height="540" alt="60Cabinets" src="https://github.com/user-attachments/assets/63ef1800-113c-47db-a451-2eeed3afddba" />
 
 [English](docs/README.en.md) · [下载三柜场景](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_3_merged.zip) · [下载 Blender 模板](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/releases/download/v1.0.0/cabinet_git.blend) · [源代码 ZIP](https://github.com/tuqiangnihao/Parametric-SimReady-Cabinet/archive/refs/tags/v1.0.0.zip)
 
-![Isaac Sim 中的抽屉交互演示，画面取自另一款双列柜](assets/cabinet.gif)
+
 
 *上图来自同系列柜体的 Isaac Sim 交互演示.*
 
-## 直接在 Isaac Sim 查看
+## 直接查看USDC文件
 
 解压整个 `cabinet_3_merged.zip`。让 `textures/`、`SimpleBake_Bakes/` 和 `cabinet_3_merged.usdc` 保持同级，保留子目录。在 Isaac Sim 或USDView 中打开 打开 USDC。这个包包含一块碰撞地面、三个独立的柜体和贴图。
 
@@ -23,6 +25,7 @@
 2. 打开视口眼睛菜单下的 **Physics**，显示碰撞形状和关节。检查抽屉内腔没有被整块凸包封死、门轴落在合页侧。
 3. 点 **Play**，确认柜体落在地面上。按住 **Shift** 用鼠标抓取门把手附近向外拖，再沿滑轨拉动抽屉。样例门的开合范围约 120°，抽屉行程 0.49 m，左右门转向相反。若整柜滑动，可减小拖动力或在重新后处理时使用 `--base fixed`。
 4. 点 **Stop** 复位。鼠标交互和覆盖层详见 [NVIDIA PhysX 视口说明](https://docs.omniverse.nvidia.com/kit/docs/omni_physics/107.3/extensions/ux/source/omni.physx.ui/docs/dev_guide/viewport_overlays.html)。
+![Isaac Sim 中的抽屉交互演示，画面取自另一款双列柜](assets/cabinet.gif)
 
 ## 在 Blender 里生成三种规格
 
@@ -55,7 +58,7 @@ C 柜采用示例专用的门区占比 `0.69`。省略时，默认比例 `0.55` 
 
 ## 应用修改器、烘焙和导出
 
-在新生成的三台柜子上运行下列命令。批量模式会逐台应用修改器、关联同类网格、三角化、写物理标签、共形展开 UV、打包并烘焙。先保存工作副本，烘焙会改变网格和材质。使用 Blender 内置 UV 工具与 Cycles，无需 SimpleBake 或 UVPackmaster。
+在新生成的三台柜子上运行下列命令。批量模式会逐台应用修改器、关联同类网格、三角化、写物理标签、共形展开 UV、打包并烘焙。先保存工作副本，烘焙会改变网格和材质。使用 Blender 内置 UV 工具与 Cycles，无需其他插件。
 
 ```python
 cab["bake"](collections=cabs, size=2048, samples=16)
@@ -79,7 +82,7 @@ cab["export_usdc"](cabs, bpy.path.abspath("//export/three.usdc"))
 
 ## 从标签生成物理属性
 
-在**系统终端**进入仓库根目录。以下命令使用独立 Python 3.12 环境，依赖只需在该环境安装一次。
+在**系统终端Windows_PowerShell**进入仓库根目录。以下命令使用独立 Python 3.12 环境，依赖只需在该环境安装一次。
 
 ```bash
 python -m pip install -r requirements.txt
