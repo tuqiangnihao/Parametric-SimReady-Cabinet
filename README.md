@@ -15,7 +15,7 @@
 
 *上图来自同系列柜体的 Isaac Sim 交互演示.*
 
-## 直接查看USDC文件
+## 直接在isaacsim中查看USDC文件
 
 解压整个 `cabinet_3_merged.zip`。让 `textures/`、`SimpleBake_Bakes/` 和 `cabinet_3_merged.usdc` 保持同级，保留子目录。在 Isaac Sim 或USDView 中打开 打开 USDC。这个包包含一块碰撞地面、三个独立的柜体和贴图。
 
