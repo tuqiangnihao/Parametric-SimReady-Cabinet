@@ -29,7 +29,10 @@
 2. 打开视口眼睛菜单下的 **Physics**，显示碰撞形状和关节。检查抽屉内腔没有被整块凸包封死、门轴落在合页侧。
 3. 点 **Play**，确认柜体落在地面上。按住 **Shift** 用鼠标抓取门把手附近向外拖，再沿滑轨拉动抽屉。样例门的开合范围约 120°，抽屉行程 0.49 m，左右门转向相反。若整柜滑动，可减小拖动力或在重新后处理时使用 `--base fixed`。
 4. 点 **Stop** 复位。鼠标交互和覆盖层详见 [NVIDIA PhysX 视口说明](https://docs.omniverse.nvidia.com/kit/docs/omni_physics/107.3/extensions/ux/source/omni.physx.ui/docs/dev_guide/viewport_overlays.html)。
+<p align="center">
 ![Isaac Sim 中的抽屉交互演示，画面取自另一款双列柜](assets/cabinet.gif)
+</p>
+
 
 ## 在 Blender 里生成三种规格
 
